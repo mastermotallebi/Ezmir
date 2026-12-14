@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F3F5F8"/>
+  <ellipse cx="200" cy="252" rx="92" ry="12" fill="#CBD5E1" opacity="0.6"/>
+  <!-- Handle -->
+  <path d="M196 146 L236 146 L248 232 C249 238 244 244 236 244 H196 C188 244 184 238 186 230 Z" fill="#1E293B"/>
+  <path d="M204 156 L228 156 L236 226 H198 Z" fill="#334155"/>
+  <!-- Trigger -->
+  <rect x="182" y="152" width="16" height="22" rx="4" fill="#C82829"/>
+  <!-- Body -->
+  <rect x="130" y="96" width="122" height="52" rx="16" fill="#C82829"/>
+  <rect x="186" y="102" width="54" height="40" rx="10" fill="#1E293B"/>
+  <!-- Torque ring -->
+  <rect x="114" y="104" width="22" height="36" rx="4" fill="#475569"/>
+  <rect x="118" y="108" width="14" height="28" rx="2" fill="#1E293B"/>
+  <!-- Hex chuck -->
+  <rect x="94" y="112" width="20" height="20" rx="3" fill="#94A3B8"/>
+  <!-- Bit -->
+  <rect x="64" y="119" width="30" height="6" rx="1" fill="#64748B"/>
+  <path d="M56 122 L64 118 V126 Z" fill="#475569"/>
+  <!-- USB-C / Battery indicator -->
+  <circle cx="232" cy="122" r="4" fill="#22C55E"/>
+  <rect x="206" y="232" width="26" height="6" rx="3" fill="#C82829"/>
+</svg>

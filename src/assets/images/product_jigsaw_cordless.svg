@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F3F5F8"/>
+  <ellipse cx="200" cy="252" rx="115" ry="13" fill="#CBD5E1" opacity="0.6"/>
+  <!-- Metal base shoe -->
+  <path d="M110 226 L282 226 L296 238 L102 238 Z" fill="#64748B"/>
+  <rect x="108" y="220" width="176" height="8" rx="2" fill="#94A3B8"/>
+  <!-- Saw blade -->
+  <rect x="128" y="180" width="6" height="72" fill="#475569"/>
+  <path d="M128 186 L123 190 L128 194 L123 198 L128 202 L123 206 L128 210 L123 214 L128 218 L123 222 L128 226 L123 230 L128 234" stroke="#1E293B" stroke-width="2" fill="none"/>
+  <!-- Guard & roller -->
+  <rect x="122" y="166" width="18" height="16" rx="3" fill="#334155"/>
+  <circle cx="136" cy="202" r="5" fill="#94A3B8"/>
+  <!-- Main body -->
+  <path d="M118 116 C118 90 144 74 176 74 H256 C276 74 292 88 292 110 V192 H242 V146 H162 V186 H118 Z" fill="#2F6B4F"/>
+  <!-- D-handle cutout -->
+  <path d="M168 98 H238 C246 98 250 104 250 112 V124 C250 130 246 134 238 134 H168 C160 134 156 128 156 120 V112 C156 104 160 98 168 98 Z" fill="#F3F5F8"/>
+  <!-- Rubber grip -->
+  <rect x="172" y="72" width="62" height="14" rx="6" fill="#1E293B"/>
+  <rect x="188" y="98" width="26" height="12" rx="4" fill="#C82829"/>
+  <!-- Motor housing -->
+  <rect x="122" y="142" width="128" height="44" rx="8" fill="#1E293B"/>
+  <circle cx="186" cy="164" r="14" fill="#334155"/>
+  <circle cx="186" cy="164" r="6" fill="#94A3B8"/>
+  <!-- Battery pack at rear -->
+  <rect x="240" y="184" width="68" height="36" rx="6" fill="#1E293B"/>
+  <rect x="246" y="190" width="56" height="10" rx="2" fill="#2F6B4F"/>
+  <rect x="280" y="204" width="18" height="6" rx="2" fill="#22C55E"/>
+</svg>

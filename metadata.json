@@ -1,0 +1,8 @@
+{
+  "name": "بازرگانی ازمیر",
+  "description": "پیش‌نمایش فروشگاه اینترنتی بازرگانی ازمیر—فروش تخصصی انواع ابزارآلات شارژی، شامل دریل شارژی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
